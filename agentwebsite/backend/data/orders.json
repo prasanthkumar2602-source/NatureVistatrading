@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1775038627978,
+    "name": "Prasanth A",
+    "email": "aprashanthk634@gmail.com",
+    "phone": "9042333539",
+    "address": "1b,pink house , pucheery village,somnagaalm,chennai-601301",
+    "product": "Green Cardamom",
+    "quantity": 2,
+    "orderedAt": "2026-04-01T10:17:07.974Z",
+    "status": "pending"
+  },
+  {
+    "id": 1775047591905,
+    "name": "Prasanth",
+    "email": "aprashanthk634@gmail.com",
+    "phone": "9042333539",
+    "address": "1b,pink house , pucheery village,somnagaalm,chennai-601301",
+    "product": "Green Cardamom",
+    "quantity": 2,
+    "orderedAt": "2026-04-01T12:46:31.887Z",
+    "status": "pending"
+  },
+  {
+    "id": 1775047714646,
+    "name": "Prasanth",
+    "email": "a.prasanth@resulticksmail.com",
+    "phone": "9042333539",
+    "address": "1b,pink house,pucherry village,somnagalam, chennai -601301",
+    "product": "Cashew Nuts",
+    "quantity": 2,
+    "orderedAt": "2026-04-01T12:48:34.633Z",
+    "status": "pending"
+  }
+]
